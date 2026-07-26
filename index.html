@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+
+    <div class="container">
+
+        <div class="display">
+            <span id="output">0</span>
+        </div>
+
+        <table>
+            <tr>
+                <td onclick="press('1')">1</td>
+                <td onclick="press('2')">2</td>
+                <td onclick="press('3')">3</td>
+                <td onclick="press('+')">+</td>
+                <td onclick="press('-')">-</td>
+            </tr>
+
+            <tr>
+                <td onclick="press('4')">4</td>
+                <td onclick="press('5')">5</td>
+                <td onclick="press('6')">6</td>
+                <td onclick="press('/')">/</td>
+                <td onclick="press('*')">*</td>
+            </tr>
+
+            <tr>
+                <td onclick="press('7')">7</td>
+                <td onclick="press('8')">8</td>
+                <td onclick="press('9')">9</td>
+                <td colspan="2" onclick="calculate()">=</td>
+            </tr>
+        </table>
+        </div>
+
+
+        <script src="./js/index.js"></script>
+</body>
+
+</html>
